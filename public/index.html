@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ecommerce-App — Home</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="nav">
+      <div class="brand" onclick="location.href='index.html'">
+        <img src="./assets/Adobe Express - file.png" alt="EchoBazaar Logo" class="logo" />
+        <h1>EchoBazaar</h1>
+    </div>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart <span class="badge" id="navCartCount">0</span></a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-left">
+      <h2>Find quality products — fast.</h2>
+      <p>Gadgets, accessories and more — all at great prices. Free shipping over ₹2,000.</p>
+      <div class="cta-row">
+        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <a href="cart.html" class="btn btn-ghost">View Cart</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="./assets/banner.png" alt="Banner image">
+      <p style="margin-top:10px;color: black;font-size:14px">New arrivals • Limited stock</p>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <main class="container">
+    <div class="section-title">
+      <h3>Featured Products</h3>
+      <div>
+        <select class="select" id="sortSelect">
+          <option value="popular">Sort: Popular</option>
+          <option value="low">Price: Low → High</option>
+          <option value="high">Price: High → Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="products" class="grid">
+      <!-- product cards injected by js/app.js -->
+    </div>
+
+    <div class="footer">
+      <p>© 2025 EchoBazaar</p>
+    </div>
+  </main>
+
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
+ 

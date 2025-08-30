@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Cart — E-Shop</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="nav">
+      <div class="brand" onclick="location.href='index.html'">
+        <img src="./assets/Adobe Express - file.png" alt="E-Shop Logo" class="logo" />
+        <h1>EchoBazaar</h1>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-wrap">
+    <div style="display:grid;grid-template-columns:2fr 380px;gap:22px">
+      <!-- left: cart items -->
+      <div>
+        <h3>Your Shopping Cart</h3>
+        <div id="cartList" style="display:flex;flex-direction:column;gap:12px;margin-top:12px">
+          <!-- Cart items injected by js/cart.js -->
+        </div>
+      </div>
+
+      <!-- right: summary -->
+      <aside class="summary">
+        <h4>Order Summary</h4>
+        <div style="display:flex;justify-content:space-between;margin:10px 0"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+        <div style="display:flex;justify-content:space-between;margin:10px 0"><span>Shipping</span><span style="color:var(--muted)">Calculated at checkout</span></div>
+        <div style="margin-top:18px">
+          <button class="btn btn-primary" id="checkoutBtn" style="width:100%">Proceed to Checkout</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="./js/cart.js" defer></script>
+</body>
+</html>

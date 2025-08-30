@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product — E-Shop</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="nav">
+      <div class="brand" onclick="location.href='index.html'">
+        <img src="./assets/Adobe Express - file.png" alt="E-Shop Logo" class="logo" />
+        <h1>EchoBazaar</h1>
+      </div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="login.html">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:20px">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start">
+      <div style="background:var(--card);padding:12px;border-radius:12px;box-shadow:var(--shadow-1)">
+        <img id="prdImg" src="./assets/products/sample.jpg" alt="Product image" style="width:100%;height:420px;object-fit:cover;border-radius:10px">
+      </div>
+
+      <div>
+        <h2 id="prdTitle">Product Name</h2>
+        <p id="prdDesc" style="color:var(--muted)">Short product blurb and selling points.</p>
+        <div style="display:flex;align-items:center;gap:12px;margin-top:12px">
+          <div style="font-size:20px;font-weight:800;color:var(--primary)" id="prdPrice">₹999</div>
+          <div style="color:var(--muted)">• Free returns • 30-day warranty</div>
+        </div>
+
+        <div style="display:flex;gap:12px;margin-top:16px;align-items:center">
+          <input id="qtyInput" type="number" value="1" min="1" style="width:80px;padding:10px;border-radius:8px;border:1px solid #e6e9ef">
+          <button class="action add" id="addToCartBtn">Add to Cart</button>
+          <a class="action view" href="cart.html">Go to Cart</a>
+        </div>
+
+        <hr style="border:none;border-top:1px solid #eee;margin-top:18px">
+        <h4>Details</h4>
+        <p id="prdLong" style="color:var(--muted)"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/product.js" defer></script>
+</body>
+</html>
